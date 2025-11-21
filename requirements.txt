@@ -1,0 +1,17 @@
+# requirements.txt for Multimodal RAG System
+
+streamlit
+sentence-transformers
+torch
+torchvision
+clip-by-openai
+faiss-cpu
+pillow
+pytesseract
+pdf2image
+PyMuPDF
+scikit-learn
+matplotlib
+numpy
+openai
+datasets
